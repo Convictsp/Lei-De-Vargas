@@ -9,6 +9,6 @@ $$
 \left[ 
   -\frac{1}{\rho}\nabla p 
   + \nu\nabla^2\vec{u} 
-  + \vec{G} 
-\right]
+\right] 
++ g
 $$
