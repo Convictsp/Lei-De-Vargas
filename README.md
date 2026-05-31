@@ -1,0 +1,2 @@
+# Lei-De-Vargas
+Equaçao
